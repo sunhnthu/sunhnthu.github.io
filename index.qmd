@@ -24,7 +24,7 @@ I am a Ph.D. candidate in Economics at Tsinghua University. My research interest
 
 ## Job Market Paper
 
-### Common AI Information and Capital Allocation
+### AI, Price Informativeness, and Capital Allocation
 
 This paper studies how common reliance on AI-generated financial information affects information aggregation and real capital allocation. Institutional managers with greater common reliance on AI-extractable information subsequently hold more similar portfolios, while endogenous reliance on a shared AI signal can make aggregate productivity respond non-monotonically to lower AI costs and greater model accuracy.
 
@@ -32,11 +32,11 @@ This paper studies how common reliance on AI-generated financial information aff
 
 <summary>Full abstract</summary>
 
-This paper studies how AI progress affects capital allocation through financial information aggregation. Using institutional portfolio holdings, we document that manager pairs with greater common alignment with AI-extractable information subsequently hold more similar portfolios. Motivated by this evidence, we develop a model in which investors choose the quantity and composition of private and AI information, and firms learn from equilibrium asset prices before investing. A shared AI model error survives aggregation and enters prices, and investors may underestimate the overlap between AI information and prices. AI progress therefore changes both investors' information precision and prices' exposure to common errors. Cheaper access initially raises aggregate productivity when high costs keep AI use negligible, but further cost reductions can reverse the gain as AI research displaces private research. Improvements from very low model accuracy can instead lower productivity when increased reliance raises common-error exposure more than informed trading reduces noise-trader contamination. Numerical equilibria trace a J-shaped relationship between model accuracy and TFP. These results show how AI progress can expand investors' information acquisition while reducing the information prices convey to firms, worsening capital allocation even when firms use prices optimally.
+This paper studies how AI progress affects financial price informativeness and the consequent capital allocation. Investors choose the intensity of both private and AI research, and firms learn from equilibrium asset prices before investing. A shared AI model error survives aggregation and enters prices, and investors may underestimate the overlap between AI information and prices. AI progress therefore increases individual information precision while raising correlation between investors, and the net effect on price informativeness can be ambiguous. Lowering costs and rising accuracy can have different effects. Empirical evidence supports the model's prediction. We construct a revealed-reliance measure of AI information for investors and find that when different investors commonly rely on AI, their portfolio structures converge. If a firm's investors are more reliant on AI, the firm's investment is less sensitive to stock prices. Our analysis shows AI can expand individual information acquisition while impairing the information prices convey to firms.
 
 </details>
 
-[Paper](files/JMP_202611.pdf){.btn .btn-primary} [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7558538){.btn .btn-outline-primary}
+[Paper](files/JMP_202612.pdf){.btn .btn-primary} [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7558538){.btn .btn-outline-primary}
 
 [View all research →](research.qmd){.more-link}
 

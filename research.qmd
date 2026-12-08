@@ -4,13 +4,13 @@ title: "Research"
 
 ## Job Market Paper
 
-### Common AI Information and Capital Allocation
+### AI, Price Informativeness, and Capital Allocation
 
 **Haoning Sun**
 
-**Abstract.** This paper studies how AI progress affects capital allocation through financial information aggregation. Using institutional portfolio holdings, we document that manager pairs with greater common alignment with AI-extractable information subsequently hold more similar portfolios. Motivated by this evidence, we develop a model in which investors choose the quantity and composition of private and AI information, and firms learn from equilibrium asset prices before investing. A shared AI model error survives aggregation and enters prices, and investors may underestimate the overlap between AI information and prices. AI progress therefore changes both investors' information precision and prices' exposure to common errors. Cheaper access initially raises aggregate productivity when high costs keep AI use negligible, but further cost reductions can reverse the gain as AI research displaces private research. Improvements from very low model accuracy can instead lower productivity when increased reliance raises common-error exposure more than informed trading reduces noise-trader contamination. Numerical equilibria trace a J-shaped relationship between model accuracy and TFP. These results show how AI progress can expand investors' information acquisition while reducing the information prices convey to firms, worsening capital allocation even when firms use prices optimally.
+**Abstract.** This paper studies how AI progress affects financial price informativeness and the consequent capital allocation. Investors choose the intensity of both private and AI research, and firms learn from equilibrium asset prices before investing. A shared AI model error survives aggregation and enters prices, and investors may underestimate the overlap between AI information and prices. AI progress therefore increases individual information precision while raising correlation between investors, and the net effect on price informativeness can be ambiguous. Lowering costs and rising accuracy can have different effects. Empirical evidence supports the model's prediction. We construct a revealed-reliance measure of AI information for investors and find that when different investors commonly rely on AI, their portfolio structures converge. If a firm's investors are more reliant on AI, the firm's investment is less sensitive to stock prices. Our analysis shows AI can expand individual information acquisition while impairing the information prices convey to firms.
 
-[Paper](files/JMP_202611.pdf){.btn .btn-primary}
+[Paper](files/JMP_202612.pdf){.btn .btn-primary}
 [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7558538){.btn .btn-outline-primary}
 
 ```{=html}
@@ -31,6 +31,8 @@ title: "Research"
 2.  [**Bubbly Booms and Welfare**](https://doi.org/10.1016/j.red.2024.02.001) — [Feng Dong](https://fengdongecon.weebly.com/), [Yang Jiao](https://sites.google.com/site/yangjiao0606/), **Haoning Sun**\*. [*Review of Economic Dynamics*]{.journal}, 2024, 53: 71–122.
 
 3.  [**Dynamic Efficiency Redux: Evidence from China**](https://doi.org/10.1111/cwe.12611) — [Feng Dong](https://fengdongecon.weebly.com/), [Jinpu Li](https://www.lijinpu.com/), **Haoning Sun**, [Siqing Wang](https://siqingwang.weebly.com/). [*China & World Economy*]{.journal}, 2025, 33(5): 196–222.
+
+4.  **Macroeconomics of Artificial Intelligence: A Review and Agenda** — [Feng Dong](https://fengdongecon.weebly.com/), [Jinpu Li](https://www.lijinpu.com/), **Haoning Sun**. [*Fundamental Research*]{.journal}, accepted.
 
 ### 中文发表论文
 
@@ -67,8 +69,6 @@ title: "Research"
 - [**Contagious Bubbles**](https://doi.org/10.2139/ssrn.3875625) — [Feng Dong](https://fengdongecon.weebly.com/), [Zhen Huo](https://zhenhuo.weebly.com/), **Haoning Sun**, [Yi Wen](https://www.acem.sjtu.edu.cn/faculty/wenyi.html). *minor R&R,* [*Journal of Monetary Economics*]{.journal}.
 
 - [**Financial Development and Housing Kuznets Curve**](https://doi.org/10.2139/ssrn.4767090) — [Zhifeng Cai](https://zhifeng-cai.github.io/), [Feng Dong](https://fengdongecon.weebly.com/), **Haoning Sun**. *R&R,* [*International Economic Review*]{.journal}.
-
-- **Macroeconomics of Artificial Intelligence: A Review and Agenda** — [Feng Dong](https://fengdongecon.weebly.com/), [Jinpu Li](https://www.lijinpu.com/), **Haoning Sun**. *R&R,* [*Fundamental Research*]{.journal}.
 
 - **内生生产网络、产业结构升级与碳排放** — 杨光、**孙浩宁（通讯作者）**、[董丰](https://fengdongecon.weebly.com/)，[《经济研究》]{.journal}，返修。
 
